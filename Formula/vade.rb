@@ -1,8 +1,8 @@
 class Vade < Formula
   desc "Markdown knowledge base of the shell commands your coding agents run"
   homepage "https://github.com/BernardoGiordano/vade"
-  url "https://github.com/BernardoGiordano/vade/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "49d360933f3c802d59e0536234421fec3344542e523151133b31e83803af6f86"
+  url "https://github.com/BernardoGiordano/vade/archive/refs/tags/v1.0.1.tar.gz"
+  sha256 "0dc503e13dfa1bb2ca1f67925c3d584e22e89ec217a948a8c4e618c660f37849"
   license "MIT"
 
   uses_from_macos "sqlite"
